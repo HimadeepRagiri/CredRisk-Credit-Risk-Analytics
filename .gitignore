@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+*.pem
+kaggle.json
+
+# Raw Home Credit data
+/data/source/home_credit/
+
+# Data files are excluded by default
+*.csv
+
+# Keep curated aggregate outputs
+!/data/exports/gold_portfolio_kpis.csv
+!/data/exports/gold_risk_segment_summary.csv
+
+# Processed data and model outputs
+/data/processed/
+outputs/
+*.joblib
+*.pkl
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Power BI local state
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
